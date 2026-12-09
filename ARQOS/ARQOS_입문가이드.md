@@ -1,4 +1,4 @@
-# ARQOS 기본 개념집 (신입사원용)
+# ARQOS 입문 가이드 — 핵심 개념과 일하는 방식
 
 > 2026.12.09 기준. Confluence(PX · Foundry Office 스페이스), Jira(PX · ARQ), Slack(#업무공유_foundry_office), Figma([ARQOS] Product Design)에서 자주 나오는 내용만 골랐습니다.
 > 자세한 규칙은 맨 끝 「더 읽을 문서」의 원문을 확인하세요. 원문과 이 문서가 다르면 **원문이 맞습니다.**
