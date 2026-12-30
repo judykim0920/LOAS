@@ -9,6 +9,7 @@
 | LOAS | 저장소 맨 위 | 업무일지 등 회사 업무 기록(`업무일지/`), 회사 공통 작성 가이드(`가이드/`) | 이 파일 |
 | ARQOS | `ARQOS/` | ARQOS 작업 · 정책 · 회의록 · 대화 기록 | `ARQOS/CLAUDE.md` |
 | SMART | `SMART/` | SMART 작업 · 정책 · 회의록 · 대화 기록 | `SMART/CLAUDE.md` |
+| 공통 기능 | `.claude/skills/` | Claude 작업 기능: `deep-interview` · `ralplan` · `team` · `autopilot` · `ralph` | 각 기능의 `SKILL.md` |
 
 **제품 폴더 구성** (ARQOS · SMART 같음)
 
